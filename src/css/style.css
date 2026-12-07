@@ -43,6 +43,11 @@ body {
   overflow-wrap: break-word;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 a {
   color: var(--link);
   text-underline-offset: 0.15em;
