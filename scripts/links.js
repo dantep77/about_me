@@ -5,13 +5,17 @@ import { readFile, readdir, access } from "node:fs/promises";
 import { join } from "node:path";
 
 const ROOT = "_site";
+const { url: SITE } = JSON.parse(await readFile("src/_data/site.json", "utf8"));
 const files = (await readdir(ROOT, { recursive: true })).filter((f) => f.endsWith(".html"));
 
 const internal = new Map(); // path -> pages that link to it
 const external = new Map(); // url -> pages that link to it
 for (const f of files) {
   const html = await readFile(join(ROOT, f), "utf8");
-  for (const [, href] of html.matchAll(/\shref="([^"]+)"/g)) {
+  for (let [, href] of html.matchAll(/\shref="([^"]+)"/g)) {
+    // Links to this site's own URL (canonical, etc.) are checked against the build,
+    // so pages that aren't deployed yet don't fail.
+    if (href.startsWith(SITE)) href = href.slice(SITE.length) || "/";
     const target = href.startsWith("/") ? internal : /^https?:/.test(href) ? external : null;
     if (!target) continue; // mailto:, #fragments
     const key = target === internal ? href.split(/[?#]/)[0] : href;
