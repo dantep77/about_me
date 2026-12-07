@@ -7,9 +7,10 @@ npm install
 npm start        # dev server at http://localhost:8080
 npm run build    # output in _site/
 npm run a11y     # axe scan (WCAG 2.2 A/AA) of _site in light + dark, desktop + mobile; needs Google Chrome
+npm run links    # check every internal and external link in _site
 ```
 
 - Content lives in `src/_data/` (experience, projects, skills, site info). Home and resume pages both read from it.
 - Blog posts: add Markdown files to `src/blog/posts/` with `title`, `date`, and `description` front matter.
 - Resume PDF: replace `src/assets/resume/Dante_Paradis_Resume.pdf` and update `resumePdfSize` in `src/_data/site.json`.
-- CI (`.github/workflows/site.yml`) builds and runs the axe scan on every PR; pushes to `main` deploy to GitHub Pages.
+- CI (`.github/workflows/site.yml`) builds and runs the axe scan and link check on every PR; pushes to `main` deploy to GitHub Pages.

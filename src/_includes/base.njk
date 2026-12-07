@@ -10,6 +10,26 @@
     <meta property="og:title" content="{{ title or site.name }}" />
     <meta property="og:description" content="{{ description or site.description }}" />
     <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="og:image" content="{{ site.url }}/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dante Paradis: Computer Science at NC State University, Data Engineer Intern at MetLife" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {%- if page.url == "/" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{ site.name }}",
+        "url": "{{ site.url }}",
+        "email": "mailto:{{ site.email }}",
+        "jobTitle": "Data Engineer Intern",
+        "worksFor": { "@type": "Organization", "name": "MetLife" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "North Carolina State University" },
+        "sameAs": ["{{ site.github }}", "{{ site.linkedin }}"]
+      }
+    </script>
+    {%- endif %}
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -40,6 +60,7 @@
     </main>
     <footer class="site-footer">
       <p>© {{ year }} {{ site.name }} · Built with Eleventy</p>
+      <p>This site doesn't use cookies or tracking.</p>
     </footer>
   </body>
 </html>

@@ -5,7 +5,8 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
-    "a11y": "node scripts/a11y.js"
+    "a11y": "node scripts/a11y.js",
+    "links": "node scripts/links.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
