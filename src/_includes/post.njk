@@ -7,3 +7,10 @@ layout: base.njk
   {{ content | safe }}
 </article>
 <p><a href="/blog/">All posts</a></p>
+<script>
+  // Videos marked data-autoplay play like GIFs, except for visitors who prefer reduced motion.
+  // They keep their controls, so anyone can pause them (WCAG 2.2.2).
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[data-autoplay]").forEach((v) => v.play().catch(() => {}));
+  }
+</script>
