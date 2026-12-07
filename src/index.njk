@@ -1,0 +1,75 @@
+---
+layout: base.njk
+---
+<div class="intro">
+  <h1>{{ site.name }}</h1>
+  <p>{{ site.education }}</p>
+  <p>{{ site.role }}</p>
+  <ul class="inline-links">
+    <li><a href="{{ site.github }}">GitHub</a></li>
+    <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+    <li><a href="mailto:{{ site.email }}">Email</a></li>
+    <li><a href="{{ site.resumePdf }}">Resume (PDF, {{ site.resumePdfSize }})</a></li>
+  </ul>
+</div>
+
+<section aria-labelledby="about">
+  <h2 id="about">About</h2>
+  <p>
+    I'm a Computer Science student at NC State (AI concentration, minor in Mathematical Data Science),
+    graduating December 2027, and I like building practical data tools. I'm currently a Data Engineer
+    Intern at MetLife, with past experience at ANDRITZ, Applied Research Associates, and Wolfpack Outfitters.
+  </p>
+</section>
+
+<section aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  {%- for job in experience %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ job.role }}, {{ job.company }}</h3>
+      <p class="meta">{{ job.dates }}</p>
+    </div>
+    <p>{{ job.summary }}</p>
+  </div>
+  {%- endfor %}
+  <p><a href="/resume/">Full details on my resume</a></p>
+</section>
+
+<section aria-labelledby="projects">
+  <h2 id="projects">Projects</h2>
+  {%- for p in projects %}
+  <div class="entry">
+    <h3>{{ p.name }}</h3>
+    <p class="meta">{{ p.tech }}</p>
+    <p>{{ p.summary }}</p>
+    {%- for l in p.links %}
+    <p><a href="{{ l.url }}">{{ l.text }}</a></p>
+    {%- endfor %}
+  </div>
+  {%- endfor %}
+</section>
+
+<section aria-labelledby="skills">
+  <h2 id="skills">Skills</h2>
+  {% include "skills.njk" %}
+</section>
+
+{%- if collections.posts.length %}
+<section aria-labelledby="writing">
+  <h2 id="writing">Latest writing</h2>
+  {%- set post = collections.posts | last %}
+  <p><a href="{{ post.url }}">{{ post.data.title }}</a></p>
+  <p class="meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | longDate }}</time></p>
+  <p><a href="/blog/">All posts</a></p>
+</section>
+{%- endif %}
+
+<section aria-labelledby="contact">
+  <h2 id="contact">Contact</h2>
+  <dl class="contact">
+    <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+    <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}">linkedin.com/in/dantep77</a></dd>
+    <dt>GitHub</dt><dd><a href="{{ site.github }}">github.com/dantep77</a></dd>
+  </dl>
+</section>

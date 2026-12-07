@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <h1>{{ title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time></p>
+  {{ content | safe }}
+</article>
+<p><a href="/blog/">All posts</a></p>

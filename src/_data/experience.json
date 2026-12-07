@@ -1,0 +1,50 @@
+[
+  {
+    "company": "MetLife",
+    "role": "Data Engineer Intern",
+    "location": "Cary, NC",
+    "dates": "Jun 2026 – Present",
+    "summary": "Python framework over 6 Power BI REST APIs, 12 Informatica ETL workflows, and an Oracle APEX app for refresh monitoring.",
+    "bullets": [
+      "Built a Python framework integrating 6 Power BI REST APIs to automatically collect operational metadata for enterprise monitoring",
+      "Cut API ingestion runtime from hours to minutes using asynchronous execution with asyncio and aiohttp",
+      "Developed 12 Informatica ETL workflows moving Power BI data through staging and dimension tables into Oracle reporting",
+      "Orchestrated API ingestion, ETL processing, and materialized view refreshes end-to-end in IBM Workload Automation, eliminating manual processes",
+      "Designed and built an Oracle APEX application giving stakeholders self-service visibility into refresh history for dataflows and materialized views"
+    ]
+  },
+  {
+    "company": "ANDRITZ",
+    "role": "Business Intelligence Developer Intern",
+    "location": "Raleigh, NC",
+    "dates": "May 2025 – Aug 2025",
+    "summary": "Automated sales and finance reporting in Power BI, saving 6+ hours a month and cutting report load times by about half.",
+    "bullets": [
+      "Automated sales and finance reporting using Power BI, SQL, and Office Scripts, saving 6+ hours/month of manual effort",
+      "Rebuilt core Power BI reports with optimized data architecture, improving load performance by ~50%",
+      "Developed scalable SQL datasets and Power BI dashboards supporting sales and finance decision-making",
+      "Leveraged AI and fuzzy matching to standardize customer data, enabling 200+ integrations and boosting report engagement ~125%"
+    ]
+  },
+  {
+    "company": "Wolfpack Outfitters",
+    "role": "Technology Sales Associate",
+    "location": "Raleigh, NC",
+    "dates": "Jan 2025 – Present",
+    "summary": "Troubleshoot student laptops and advise on technology purchases.",
+    "bullets": [
+      "Diagnosed and resolved software and hardware issues on customer laptops while advising students on technology purchases matched to their coursework"
+    ]
+  },
+  {
+    "company": "Applied Research Associates",
+    "role": "Administrative Intern",
+    "location": "Raleigh, NC",
+    "dates": "Jan 2024 – Aug 2024",
+    "summary": "Built JavaScript purchasing workflows and SharePoint + Power BI business metric reports.",
+    "bullets": [
+      "Developed internal purchasing workflows in JavaScript for organization-wide adoption",
+      "Built interactive business metric reports with SharePoint and Power BI"
+    ]
+  }
+]

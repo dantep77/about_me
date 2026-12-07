@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+    <meta name="description" content="{{ description or site.description }}" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ title or site.name }}" />
+    <meta property="og:description" content="{{ description or site.description }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <script src="/js/theme.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <nav aria-label="Main">
+        <ul>
+          {%- for item in [["Home", "/"], ["Resume", "/resume/"], ["Blog", "/blog/"]] %}
+          <li><a href="{{ item[1] }}"{% if page.url == item[1] %} aria-current="page"{% endif %}>{{ item[0] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" aria-pressed="false" hidden>Dark theme</button>
+    </header>
+    <main id="main" tabindex="-1">
+      {{ content | safe }}
+    </main>
+    <footer class="site-footer">
+      <p>© {{ year }} {{ site.name }} · Built with Eleventy</p>
+    </footer>
+  </body>
+</html>
