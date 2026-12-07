@@ -15,7 +15,7 @@ As I progressed through my CS coursework, I became more familiar with Git and re
   <figcaption>The terminal-style site. Visitors typed commands like <code>help</code> to find anything.</figcaption>
 </figure>
 
-That brings us to now, December 2026. This semester, I took some classes that have really formed my perspective on design and software engineering (Software Engineering &amp; HCI). I've realized that the point of my site is to let users and potential recruiters find information about me (hence the name of the repo, "about_me"). The old terminal-style version did not facilitate this, and I feel bad for any recruiters that had to sit through the typing animations on my old website.
+That brings us to now, December 2026. This semester, I took some classes that have really formed my perspective on design and software engineering (Software Engineering &amp; HCI). One idea from HCI that stuck with me is to figure out the tasks people come to a site to do and design around those tasks. For my site, the tasks are pretty simple: find out who I am, see what I've worked on, grab my resume, or get in touch. I've realized that the point of my site is to let users and potential recruiters find information about me (hence the name of the repo, "about_me"). The old terminal-style version did not facilitate this, and I feel bad for any recruiters that had to sit through the typing animations on my old website.
 
 <figure>
   <video controls muted loop playsinline data-autoplay preload="metadata" width="1280" height="360" poster="/assets/blog/terminal-intro-poster.jpg">
@@ -25,9 +25,9 @@ That brings us to now, December 2026. This semester, I took some classes that ha
   <figcaption>The old welcome animation. It typed out four lines of text, and visitors had to wait 8.8 seconds before they could enter a command.</figcaption>
 </figure>
 
-For the current version, I took inspiration from one of my [professors' websites](https://doctorsensei.com), [Berkshire Hathaway's](https://www.berkshirehathaway.com), and [Craigslist](https://craigslist.org). I focused on making information easily findable and considering accessibility from the start. I'm really happy with the end product, and I plan to keep this version for the foreseeable future.
+For the current version, I took inspiration from one of my [professors' websites](https://doctorsensei.com), [Berkshire Hathaway's](https://www.berkshirehathaway.com), and [Craigslist](https://craigslist.org). I focused on making information easily findable and considering accessibility from the start. Every task from that list is now one click or one scroll from the homepage. Every page is automatically checked against WCAG 2.2 on every change, the site works just as well on a phone as on a desktop, and all of the text has a contrast ratio of at least 7:1 (WCAG only requires 4.5:1). I'm really happy with the end product, and I plan to keep this version for the foreseeable future.
 
 <figure>
   <img src="/assets/blog/new-site.png" width="1280" height="720" alt="The new site: a centered serif header with my name, school, current role, and links to GitHub, LinkedIn, email, and my resume, followed by plain About and Experience sections on a white background.">
-  <figcaption>The new site. Everything is one click or one scroll from the homepage.</figcaption>
+  <figcaption>The new site: name, role, and links up top, then everything else in plain sections.</figcaption>
 </figure>
