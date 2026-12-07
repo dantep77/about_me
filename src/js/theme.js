@@ -3,7 +3,8 @@ const btn = document.getElementById("theme-toggle");
 const root = document.documentElement;
 const isDark = () =>
   root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-const sync = () => btn.setAttribute("aria-pressed", String(isDark()));
+// Label names the theme the button switches to.
+const sync = () => (btn.textContent = isDark() ? "Light theme" : "Dark theme");
 
 btn.hidden = false;
 sync();
