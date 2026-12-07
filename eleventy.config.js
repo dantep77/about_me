@@ -1,5 +1,5 @@
 export default function (eleventyConfig) {
-  for (const path of ["src/css", "src/js", "src/assets", "src/favicon.ico", "src/favicon.svg","src/CNAME"]) {
+  for (const path of ["src/css", "src/js", "src/assets", "src/favicon.ico", "src/favicon.svg","src/CNAME", "src/robots.txt"]) {
     eleventyConfig.addPassthroughCopy(path);
   }
   eleventyConfig.addGlobalData("year", new Date().getFullYear());
