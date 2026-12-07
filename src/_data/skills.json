@@ -1,0 +1,7 @@
+[
+  { "group": "Languages", "items": "Python, Java, C, SQL, JavaScript, TypeScript, HTML/CSS" },
+  { "group": "Data Engineering & BI", "items": "Power BI, Informatica Cloud, Oracle 19c, Oracle APEX, IBM Workload Automation, REST APIs, asyncio, aiohttp" },
+  { "group": "ML & Libraries", "items": "Pandas, NumPy, Scikit-Learn, TensorFlow/Keras, Matplotlib, Seaborn, NLTK, Plotly, Streamlit, Jupyter" },
+  { "group": "Frameworks & Web", "items": "Flask, Spring Boot, Hibernate, React, Vite, Express" },
+  { "group": "Tools & Systems", "items": "Git, Maven, JUnit, GitHub Actions, SQLite, Linux (Debian), Tailscale, Jenkins, Excel, VS Code, Claude API, Claude Code" }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "about-me",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "a11y": "node scripts/a11y.js"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.65.2"
+  }
+}

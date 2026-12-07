@@ -1,0 +1,62 @@
+[
+  {
+    "name": "FF Digest",
+    "tech": "Python, SQLite, GitHub Actions, React, Claude API",
+    "summary": "Automated fantasy football digest: ingests live FantasyPros data twice a week, emails rules-based insights, and adds optional Claude narration.",
+    "onResume": true,
+    "bullets": [
+      "Built an automated fantasy football digest that ingests live FantasyPros data into SQLite twice weekly via GitHub Actions and emails rules-based insights (ranking movers, injury changes, expert disagreement)",
+      "Added optional Claude narration constrained to the structured insights, with fallback to rules-only output; archived every digest on a React site hosted on GitHub Pages"
+    ]
+  },
+  {
+    "name": "Twenty-One",
+    "tech": "Java, Maven, JUnit 5, GitHub Actions",
+    "summary": "Full-featured Blackjack engine with betting, splits, double downs, insurance, and surrender, plus a basic-strategy coach mode that explains every suggested move. Backed by a 96-test JUnit suite and CI on every push.",
+    "links": [{ "text": "Twenty-One on GitHub", "url": "https://github.com/dantep77/Twenty-One" }]
+  },
+  {
+    "name": "OSSUARY",
+    "tech": "GDScript, Godot, Genetic Algorithms",
+    "summary": "Roguelike whose opponents are bred by a genetic algorithm that learns from the player's fighting habits, with an automated headless test suite.",
+    "onResume": true,
+    "bullets": [
+      "Developed a roguelike whose opponents are bred by a genetic algorithm that learns from the player's fighting habits; wrote an automated headless test suite"
+    ]
+  },
+  {
+    "name": "AI Sentiment Analysis",
+    "tech": "Python, Scikit-learn, NLP, Streamlit",
+    "summary": "Logistic regression classifier trained on 50,000 IMDB reviews with TF-IDF features, reaching 90% test accuracy.",
+    "onResume": true,
+    "links": [{ "text": "Movie review sentiment demo", "url": "https://movie-review-sentiments.streamlit.app/" }],
+    "bullets": [
+      "Trained a logistic regression classifier on 50,000 IMDB reviews using NLP preprocessing and TF-IDF vectorization, reaching 90% test accuracy; deployed as a Streamlit app"
+    ]
+  },
+  {
+    "name": "Music Streaming Trends Dashboard",
+    "tech": "Python, Pandas, Streamlit",
+    "summary": "Interactive dashboard analyzing global music streaming data by artist, listener age, and country to surface regional genre preferences."
+  },
+  {
+    "name": "Home Lab Server",
+    "tech": "Debian Linux, Jellyfin, Tailscale",
+    "summary": "Self-hosted Debian server running Jellyfin media streaming, with secure remote access over a Tailscale private network.",
+    "onResume": true,
+    "bullets": [
+      "Set up and maintain a self-hosted Debian server running Jellyfin media streaming, with secure remote access over a Tailscale private network"
+    ]
+  },
+  {
+    "name": "This Website",
+    "tech": "Eleventy, HTML, CSS",
+    "summary": "Static, accessible portfolio tested against WCAG 2.2 AA with axe on every pull request.",
+    "links": [{ "text": "Website source on GitHub", "url": "https://github.com/dantep77/about_me" }]
+  },
+  {
+    "name": "Wolfpack Scheduler",
+    "tech": "Java, JUnit",
+    "summary": "Course scheduling platform built with object-oriented design patterns and a JUnit test suite, developed for CSC 216 at NC State."
+  }
+]

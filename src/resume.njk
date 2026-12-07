@@ -1,0 +1,65 @@
+---
+layout: base.njk
+title: Resume
+permalink: /resume/
+description: Resume of Dante Paradis, Computer Science student at NC State and Data Engineer Intern at MetLife.
+---
+<div class="page-head">
+  <h1>Resume</h1>
+  <a class="button" href="{{ site.resumePdf }}" download>Download PDF ({{ site.resumePdfSize }})</a>
+</div>
+<p class="meta">
+  <a href="mailto:{{ site.email }}">{{ site.email }}</a> ·
+  <a href="{{ site.github }}">github.com/dantep77</a> ·
+  <a href="{{ site.linkedin }}">linkedin.com/in/dantep77</a> ·
+  {{ site.location }}
+</p>
+
+<section aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  {%- for job in experience %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ job.company }}, {{ job.role }}</h3>
+      <p class="meta">{{ job.dates }}</p>
+    </div>
+    <p class="meta">{{ job.location }}</p>
+    <ul>
+      {%- for b in job.bullets %}
+      <li>{{ b }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>
+
+<section aria-labelledby="projects">
+  <h2 id="projects">Projects</h2>
+  {%- for p in projects %}{% if p.onResume %}
+  <div class="entry">
+    <h3>{{ p.name }}</h3>
+    <p class="meta">{{ p.tech }}</p>
+    <ul>
+      {%- for b in p.bullets %}
+      <li>{{ b }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endif %}{% endfor %}
+</section>
+
+<section aria-labelledby="skills">
+  <h2 id="skills">Technical Skills</h2>
+  {% include "skills.njk" %}
+</section>
+
+<section aria-labelledby="education">
+  <h2 id="education">Education</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <h3>North Carolina State University</h3>
+      <p class="meta">Dec 2027</p>
+    </div>
+    <p>B.S. Computer Science, AI Concentration; Minor in Mathematical Data Science · GPA 3.75</p>
+  </div>
+</section>
