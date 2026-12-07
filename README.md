@@ -11,6 +11,6 @@ npm run links    # check every internal and external link in _site
 ```
 
 - Content lives in `src/_data/` (experience, projects, skills, site info). Home and resume pages both read from it.
-- Blog posts: add Markdown files to `src/blog/posts/` with `title`, `date`, and `description` front matter.
+- Blog posts: copy `templates/blog-post.md` to `src/blog/posts/<slug>.md` and fill it in. Images go in `src/assets/blog/`.
 - Resume PDF: replace `src/assets/resume/Dante_Paradis_Resume.pdf` and update `resumePdfSize` in `src/_data/site.json`.
 - CI (`.github/workflows/site.yml`) builds and runs the axe scan and link check on every PR; pushes to `main` deploy to GitHub Pages.
