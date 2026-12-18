@@ -1,5 +1,13 @@
 [
   {
+    "company": "Cisco",
+    "role": "Software Engineer Intern (Incoming)",
+    "location": "Research Triangle Park, NC",
+    "dates": "Summer 2027",
+    "summary": "Incoming backend / full-stack software engineering intern.",
+    "bullets": []
+  },
+  {
     "company": "MetLife",
     "role": "Data Engineer Intern",
     "location": "Cary, NC",
