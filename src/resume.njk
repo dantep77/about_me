@@ -2,7 +2,7 @@
 layout: base.njk
 title: Resume
 permalink: /resume/
-description: Resume of Dante Paradis, Computer Science student at NC State and Data Engineer Intern at MetLife.
+description: Resume of Dante Paradis, Computer Science student at NC State, Data Engineer Intern at MetLife, and incoming Software Engineer Intern at Cisco.
 ---
 <div class="page-head">
   <h1>Resume</h1>
@@ -24,11 +24,15 @@ description: Resume of Dante Paradis, Computer Science student at NC State and D
       <p class="meta">{{ job.dates }}</p>
     </div>
     <p class="meta">{{ job.location }}</p>
+    {%- if job.bullets.length %}
     <ul>
       {%- for b in job.bullets %}
       <li>{{ b }}</li>
       {%- endfor %}
     </ul>
+    {%- else %}
+    <p>{{ job.summary }}</p>
+    {%- endif %}
   </div>
   {%- endfor %}
 </section>
