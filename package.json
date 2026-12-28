@@ -9,8 +9,8 @@
     "links": "node scripts/links.js"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@axe-core/playwright": "^4.14.1",
-    "playwright": "^1.65.2"
+    "playwright": "^1.66.1"
   }
 }
